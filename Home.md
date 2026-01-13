@@ -10,7 +10,7 @@
 - [[Getting Started]] - Install and set up your first proxy host
 - [[Features]] - Explore what Pingora Proxy Manager can do
 - [[Configuration Guide]] - Detailed guide on configuring hosts, SSL, and more
-- [[Deployment]] - Best practices for production deployment
+- [[Deployment Guide]] - Best practices for production deployment
 - [[FAQ]] - Frequently asked questions and troubleshooting
 
 ### Developer Guide
