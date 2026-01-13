@@ -1,5 +1,3 @@
-# FAQ & Troubleshooting
-
 Common questions and issues.
 
 ## General Questions
