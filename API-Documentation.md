@@ -1,5 +1,3 @@
-# API Documentation
-
 The Pingora Proxy Manager provides a RESTful API on port 81. All requests (except login) require a JWT token in the `Authorization` header.
 
 ## Base URL
