@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to Pingora Proxy Manager! This guide will help you get your proxy up and running in minutes.
 
 ## Table of Contents
