@@ -3,7 +3,7 @@
   * [[Getting Started]]
   * [[Features]]
   * [[Configuration Guide]]
-  * [[Deployment]]
+  * [[Deployment Guide]]
   * [[FAQ]]
 * **Developer Guide**
   * [[Architecture]]
