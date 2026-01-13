@@ -1,5 +1,3 @@
-# Project Structure
-
 A guide to the directories and files in this repository.
 
 ## Root Directory
