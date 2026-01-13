@@ -1,5 +1,3 @@
-# Features
-
 Pingora Proxy Manager is packed with features designed for performance and ease of use.
 
 ## Table of Contents
