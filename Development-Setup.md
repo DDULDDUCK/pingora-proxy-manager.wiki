@@ -1,5 +1,3 @@
-# Development Setup
-
 Follow these instructions to set up a local development environment.
 
 ## Prerequisites
