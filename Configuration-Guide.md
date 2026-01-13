@@ -1,5 +1,3 @@
-# Configuration Guide
-
 This guide provides detailed instructions on how to configure the various components of Pingora Proxy Manager.
 
 ## Table of Contents
