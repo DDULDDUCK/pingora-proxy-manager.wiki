@@ -1,5 +1,3 @@
-# Contributing Guide
-
 First off, thank you for considering contributing to Pingora Proxy Manager! It's people like you that make it a great tool for everyone.
 
 ## Code of Conduct
