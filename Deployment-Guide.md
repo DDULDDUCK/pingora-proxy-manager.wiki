@@ -1,5 +1,3 @@
-# Deployment Guide
-
 Best practices for deploying Pingora Proxy Manager in a production environment.
 
 ## Table of Contents
