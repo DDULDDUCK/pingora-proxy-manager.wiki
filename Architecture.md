@@ -1,5 +1,3 @@
-# Architecture
-
 Pingora Proxy Manager follows a Control Plane / Data Plane architecture, both implemented in Rust within a single binary for simplicity and performance.
 
 ## System Overview
