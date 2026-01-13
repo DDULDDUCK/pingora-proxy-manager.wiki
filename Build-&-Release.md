@@ -1,5 +1,3 @@
-# Build & Release
-
 How we build and release Pingora Proxy Manager.
 
 ## Multi-stage Docker Build
